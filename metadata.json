@@ -1,0 +1,6 @@
+{
+  "name": "CineMatch AI",
+  "description": "Intelligent Movie Recommendation, Entertainment Analytics & Personalized Streaming Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
